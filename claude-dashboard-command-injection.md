@@ -1,7 +1,7 @@
 # claude-dashboard 커맨드 인젝션 취약점 트러블슈팅
 
 > 날짜: 2026-03-01
-> 프로젝트: [claude-dashboard](https://github.com/seunggabi/claude-dashboard)
+> 프로젝트: [agent9s](https://github.com/seunggabi/agent9s) (당시 이름 claude-dashboard)
 > 관련 버전: v0.x (PR #47 수정)
 
 ---

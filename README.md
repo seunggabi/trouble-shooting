@@ -9,7 +9,7 @@
 | ai-heatmap | [ai-heatmap-multi-machine-merge](ai-heatmap-multi-machine-merge.md) | 두 컴퓨터의 데이터가 합쳐지지 않고 현재 컴퓨터 것만 남음 |
 | ai-heatmap | [ai-heatmap-npx-cache](ai-heatmap-npx-cache.md) | 새 버전을 배포했는데 `npx`가 옛 버전을 계속 실행함 |
 | claude-command | [claude-command-install-non-idempotent](claude-command-install-non-idempotent.md) | 설치 스크립트를 두 번째 실행하면 멈춤 |
-| claude-dashboard | [claude-dashboard-command-injection](claude-dashboard-command-injection.md) | 세션 이름의 특수문자로 의도하지 않은 명령이 실행될 수 있음 |
+| agent9s (옛 claude-dashboard) | [claude-dashboard-command-injection](claude-dashboard-command-injection.md) | 세션 이름의 특수문자로 의도하지 않은 명령이 실행될 수 있음 |
 | cron-manager | [cron-manager-run-now-bugs](cron-manager-run-now-bugs.md) | 앱을 강제로 끈 뒤 Run Now 버튼이 계속 비활성화됨 |
 | cron-manager | [cron-manager-run-now-wsl-path](cron-manager-run-now-wsl-path.md) | 설치된 Windows 앱에서만 즉시실행 버튼이 반응하지 않음 |
 | mac-ops | [mac-ops-homebrew-wrong-version](mac-ops-homebrew-wrong-version.md) | Homebrew로 설치하면 엉뚱한 버전이 표시됨 |
